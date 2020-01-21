@@ -19,7 +19,7 @@ $ source pipeline_diacritizer_env/bin/activate  # You should run pipeline_diacri
 To ensure the correct execution of our tool, it is recommended that you replicate the exact environment using the same packages and versions before installing it. This can be done using the following command.
 
 ```bash
-(pipeline_diacritizer_env) $ python3 -m pip install -r https://github.com/Hamza5/Pipeline-diacritizer/blob/master/requirements.txt
+(pipeline_diacritizer_env) $ python3 -m pip install -r https://raw.githubusercontent.com/Hamza5/Pipeline-diacritizer/master/requirements.txt
 ```
 
 ### Install the package
