@@ -1,6 +1,8 @@
 ## Description
 Transforming a raw diacritized Arabic text to the format expected by Pipeline-diacritizer requires a step of preprocessing. In this step, sentences without diacritized text or containing foreign words are removed. In addition, inconsistent variations of diacritizations are normalized and some errors are fixed.
 
+## Command
+
 The preprocessing is done by this command:
 ```
 pipeline_diacritizer preprocess [-h] [--min-words MIN_WORDS]
